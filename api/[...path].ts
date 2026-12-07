@@ -1,1 +1,3 @@
-export { default } from '../server/handler.js';
+import handler from '../server/handler.js';
+
+export default handler;

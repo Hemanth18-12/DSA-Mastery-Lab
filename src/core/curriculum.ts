@@ -1,4 +1,4 @@
-import type { Algorithm } from './trace';
+import type { Algorithm } from './trace.js';
 export type TestCase = { input: unknown; expected: unknown; hidden?: boolean };
 export type Choice = { prompt: string; options: string[]; answer: number; why: string };
 export type Lesson = {

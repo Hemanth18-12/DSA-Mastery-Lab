@@ -1,4 +1,4 @@
-import type { TestCase } from './curriculum';
+import type { TestCase } from './curriculum.js';
 export type RunResult = {
   results: { passed: boolean; actual?: unknown; error?: string }[];
   logs: string[];

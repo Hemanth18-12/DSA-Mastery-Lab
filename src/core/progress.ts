@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { lessons } from './curriculum';
+import { lessons } from './curriculum.js';
 export const statuses = [
   'not-started',
   'learning',
